@@ -28,7 +28,7 @@ function Hero(): React.JSX.Element {
             <span className="font-medium text-[#C3E9EF]">Secured by</span>
             <div className="flex items-center gap-1">
               <GithubSVG height={16} width={16} />
-              <span>Github Secure Open Source Fund</span>
+              <span>GitHub Secure Open Source Fund</span>
             </div>
           </div>
           <h1
